@@ -9,12 +9,14 @@ Links to sites, app, technologies, whatever that help us to do the things we do 
 New ideas for developing, both in terms of ideation and creation.
 * [Decision Tree](http://dt.dev.kit.cm/)
 * [I70 Demonstration](http://i70.dev.kit.cm/)
-* [Pi](http://pi.dev.kit.cm/)
+* [Pi](http://pi.dev.kit.cm/), perhaps using Kaazing
 * [Reading the City API](http://rtc.dev.kit.cm/) and [Reading the City Phone App](http://invis.io/5WS9FB98)
 * [Dropzone File Sharing](http://dropzone.dev.kit.cm/)
+* Share tool: Sharing encrypted messages, files, location
 * [KT Commons Dashboard](http://commons.dev.kit.cm/)
 * [Domain Check](http://domain-check.dev.kit.cm/)
 * [MoSShE](http://mosshe.kit.cm)
+* Keystone Library
 
 ### Branding Projects
 
@@ -41,3 +43,7 @@ Here's an unorganized mess of ideas.  Ideally, be as verbose as you can.  Eventu
 * [Ansible (Simple IT Automation)](http://ansible.com/)
 * Forsite hardware as a commodity, standardize a platform
 * End to end Infrastructure as a Service
+* Heatmaps
+* Osmosis
+* Kloud x10 (OpenStack?)
+* Cool Tools repo to share tools you use with your peers

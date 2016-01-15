@@ -13,4 +13,4 @@ Reading really is a requirement for this group.  If you don't like to read, we'r
 All the pages are accessible through the page menu on the right.  Here are some of the more important pages:
 
 * [[KIL Docs]] -- Frameworks, Guidelines, Rules, etc
-* [[Idea List]] -- Keep this up-to-date!  Have an idea?  Add it here.  It doesn't matter how raw and uncooked the idea is: don't lose it, list it here!  Add as much detail as you can.  Provide links.  Eventually build a prototype, create a project page, and link to it here!  BTW, projects can be *anything*!  Software, hardware, graphics, documents, templates, whatever.
+* [[KIL List]] -- Keep this up-to-date!  Have an idea?  Add it here.  It doesn't matter how raw and uncooked the idea is: don't lose it, list it here!  Add as much detail as you can.  Provide links.  Eventually build a prototype, create a project page, and link to it here!  BTW, projects can be *anything*!  Software, hardware, graphics, documents, templates, whatever.
